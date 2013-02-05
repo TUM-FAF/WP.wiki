@@ -1,4 +1,4 @@
-_ _
+
 # Windows Programming laboratories repository
 
 ## Prerequisites
