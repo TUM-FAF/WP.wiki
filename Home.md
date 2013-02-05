@@ -1,4 +1,4 @@
-_leave it here to have h1 title visible_
+_ _
 # Windows Programming laboratories repository
 
 ## Prerequisites
