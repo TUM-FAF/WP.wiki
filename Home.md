@@ -32,9 +32,13 @@ Laboratory works are more complex, covers all the material from _Old curriculum 
 
 You'll have to work using GIT. If you’ll submit your work before deadline (DL), I’ll count it as presence at laboratory hours.
 
+List of available laboratory works and their details are on [[Red Pill page|https://github.com/TUM-FAF/WP/wiki/Red-Pill]].
+
 ### Blue Pill
 You’ll follow _Old curriculum_.
 Laboratory works are easier, but have less points.
+
+List of available laboratory works and their details are on [[Blue Pill page|https://github.com/TUM-FAF/WP/wiki/Blue-Pill]].
 
 ## Grading Policy
 You can foresee your marks by following [[Grading Policy rules|https://github.com/TUM-FAF/WP/wiki/Grading-Policy]].
