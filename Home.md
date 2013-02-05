@@ -40,4 +40,4 @@ Laboratory works are easier, but have less points.
 You can foresee your marks by following [[Grading Policy rules|https://github.com/TUM-FAF/WP/wiki/Grading-Policy]]
 
 ## Submissin Process
-In order to pass this course you have to submit all you laboratory works. For details view [[Submission Process||https://github.com/TUM-FAF/WP/wiki/Submission-Process]] page.
+In order to pass this course you have to submit all you laboratory works. For details view [[Submission Process||https://github.com/TUM-FAF/WP/wiki/Submission-process]] page.
