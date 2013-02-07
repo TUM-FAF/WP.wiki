@@ -42,9 +42,9 @@ You must have at least 3 points left for each next laboratory work.
 You gain points for:
 * Submitting laboratory work before deadline day **(1 pt)**
 * Following clear and nice code style **(1 pt)**
-* Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _more details on_ [Submission Process](https://github.com/TUM-FAF/WP/wiki/Submission-Process) _page_
+* Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _only for Red Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * You are working as a programmer and you can prove that you are familiar with [provided purposes](https://github.com/TUM-FAF/WP/wiki) **(5 pt)** _can be used only once_
-* Submission papers that follow standards **(1 pt)** _only for Blue Pill, details_ [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)
+* Submission papers that follow standards **(1 pt)** _only for Blue Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * Active member of Enlightenment **(1 pt)** _can be used only once_
 * Making additional tasks provided in laboratory work **(0-7 pt)** _number of points will be mentioned for each task_
 
