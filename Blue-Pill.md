@@ -10,7 +10,7 @@ Knowledge about basics of event-driven programming, understanding of window’s 
 * On windows resize, text should reflow and be in window's middle (vertically and horizontally)
 
 ### Tasks with points
-* Limit minimal window width and height in order to keep text visible allways **(1pt)**
+* Limit minimal window width and height in order to keep text visible always **(1pt)**
 * Change behavior of different window actions (at least 3). For ex.: on clicking close button, move window to a random location on display working space. **(1pt)**
 
 ## Laboratory work #2
