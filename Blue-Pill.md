@@ -1,5 +1,7 @@
 [Technical University of Moldova](http://utm.md/) [Windows Programming Guidebook](https://www.dropbox.com/sh/643ep7vjhoigsoo/sNdYg0iPih) _(in romanian)_
 
+These laboratory works are based on Charles Petzold _Programming Windows_ book (5th edition).
+
 # Laboratory work #1
 ## Window Handling.
 ### Purpose
