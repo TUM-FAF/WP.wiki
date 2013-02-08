@@ -53,6 +53,10 @@ If your question is still unanswered then:
 * if your question is about schedule, classroom, some events, some deadlines or anything else that is specific for your group, ask it on [facebook page](http://www.facebook.com/groups/faflabs/)
 * otherwise ask questions about laboratory works by opening [new issues](https://github.com/TUM-FAF/WP/issues/new)
 
+## Stay updated
+In order to recieve changes on repository or on its wiki, there is a **watching** button on top of repository page.
+Also you can keep an eye (email feeds, sms notifications ...) on [facebook group page](http://www.facebook.com/groups/faflabs/).
+
 ## Want to contribute?
 ### Contribute to laboratory works descriptions or samples
 To edit laboratory works descriptions or samples do a [pull request](https://help.github.com/articles/using-pull-requests) to [WP repository](https://github.com/TUM-FAF/WP) with your proposals/changes/typo fixes.
