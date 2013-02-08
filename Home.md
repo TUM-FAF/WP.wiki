@@ -45,3 +45,10 @@ You can foresee your marks by following [[Grading Policy rules|https://github.co
 
 ## Submission Process
 In order to pass this course you have to submit all you laboratory works. For details view [[Submission Process page|https://github.com/TUM-FAF/WP/wiki/Submission-Process]].
+
+## Having questions?
+First check [issues page](https://github.com/TUM-FAF/WP/issues?state=open) and [closed issues page](https://github.com/TUM-FAF/WP/issues?page=1&state=closed). Then check [facebook page](http://www.facebook.com/groups/faflabs/).
+
+If your question is still unanswered then:
+* if your question is about schedule, classroom, some events, some deadlines or anything else that is specific for your group, ask it on [facebook page](http://www.facebook.com/groups/faflabs/)
+* otherwise ask questions about laboratory works by opening [new issues](https://github.com/TUM-FAF/WP/issues/new)
