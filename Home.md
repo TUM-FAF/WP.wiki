@@ -54,5 +54,15 @@ If your question is still unanswered then:
 * otherwise ask questions about laboratory works by opening [new issues](https://github.com/TUM-FAF/WP/issues/new)
 
 ## Want to contribute?
-You can edit wiki pages with missing or useful information.
-You can also do [pull requests](https://help.github.com/articles/using-pull-requests) to [WP repository](https://github.com/TUM-FAF/WP) with your proposals/changes/typo fixes.
+### Contribute to laboratory works descriptions or samples
+To edit laboratory works descriptions or samples do a [pull request](https://help.github.com/articles/using-pull-requests) to [WP repository](https://github.com/TUM-FAF/WP) with your proposals/changes/typo fixes.
+
+### Contribute to wiki
+To edit/create a wiki page do:
+* Manually create a fork of the WP wiki on your GitHub account:
+  * Create a new repository on your GitHub account. Let's call it "WP-Wiki"
+  * Clone the WP wiki repo to your local machine somewhere: ```git clone git@github.com:TUM-FAF/WP.wiki.git```
+  * Remove the original "origin" remote and add your github repo as new "origin" ```git remote rm origin``` and ```git remote add origin git://github.com/<YOUR_USERNAME>/WP.wiki.git```
+* Make your proposed changes locally, then push them to your github account:
+  * ```git push -u origin master``` _('-u origin master' only required the first time; afterwards just do git push)_
+* Submit a ticket to the [WP issue tracker](https://github.com/TUM-FAF/WP/issues) requesting me to review your changes and merge them in. **Please be sure to include a link to your repo and describe what you've changed.**
