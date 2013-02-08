@@ -1,7 +1,7 @@
 # _do not remove_
 # Laboratory work #1
 ## Window. Window handling. Basic window’s form elements
-For details go to [lab#1 branch](https://github.com/TUM-FAF/WP/tree/lab%231)
+For details go to [lab#1 folder](https://github.com/TUM-FAF/WP/blob/master/lab%231/lab%231.md)
 
 ## Laboratory work #2
 _todo_
