@@ -1,4 +1,7 @@
 # Submission Process
+
+**All reports should be in english and in .PDF format**
+
 # Red Pill
 First of all you need access to a private/public organization repository. For this follow:
 * Register on GitHub
@@ -16,8 +19,8 @@ When your repository is set up, I suggest doing following steps:
 5. Work on your lab, commit often
 6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of
 7. Merge branch with master
-8. Create a laboratory work report (pdf format) that will contain:
-  * First page - Title page
+8. Create a laboratory work report that will contain:
+  * Title page
   * Next pages - a copy of readme
 9. Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/permalink/489015967801646/) with topic: [TUM][FAF Labs][WP] Name Surname
 
@@ -25,3 +28,16 @@ To submit other laboratory works, start from point 3 or 4.
 Send laboratory work's reports into the same email topic (write into the same thread).
 
 # Blue Pill
+If you want to keep code on GitHub, look upper.
+
+You have to perform laboratory works based on Windows [Programming Guidebook](https://www.dropbox.com/sh/643ep7vjhoigsoo/sNdYg0iPih) that you can find in university library.
+
+You report should contain:
+* Title page (1 page)
+* Theory (an average of 0.5 to 2 pages)
+* Explanation of how you've done/implemented laboratory tasks (make references to code snippets from Appendices)
+* Conclusion (0.3 to 1 page)
+* Bibliography (if any)
+* Appendices (here should be your code and screenshots)
+
+Your report should follow **Gost 7.32-2001** standart.
