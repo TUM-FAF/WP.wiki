@@ -52,3 +52,7 @@ First check [issues page](https://github.com/TUM-FAF/WP/issues?state=open) and [
 If your question is still unanswered then:
 * if your question is about schedule, classroom, some events, some deadlines or anything else that is specific for your group, ask it on [facebook page](http://www.facebook.com/groups/faflabs/)
 * otherwise ask questions about laboratory works by opening [new issues](https://github.com/TUM-FAF/WP/issues/new)
+
+## Want to contribute?
+You can edit wiki pages with missing or useful information.
+You can also do [pull requests](https://help.github.com/articles/using-pull-requests) to [WP repository](https://github.com/TUM-FAF/WP) with your proposals/changes/typo fixes.
