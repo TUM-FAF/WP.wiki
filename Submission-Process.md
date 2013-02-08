@@ -16,7 +16,7 @@ When your repository is set up, I suggest doing following steps:
 5. Work on your lab, commit often
 6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of
 7. Merge branch with master
-8. Create a laboratory work report that will contain:
+8. Create a laboratory work report (pdf format) that will contain:
   * First page - Title page
   * Next pages - a copy of readme
 9. Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/permalink/489015967801646/) with topic: [TUM][FAF Labs][WP] Name Surname
