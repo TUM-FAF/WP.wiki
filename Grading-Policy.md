@@ -45,6 +45,7 @@ You gain points for:
 * Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _only for Red Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * You are working as a programmer and you can prove that you are familiar with [provided purposes](https://github.com/TUM-FAF/WP/wiki) **(5 pt)** _can be used only once_
 * Submission papers that follow standards **(1 pt)** _only for Blue Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
+* Make some considerable and useful contribution to [WP repository wiki](https://github.com/TUM-FAF/WP/wiki) **(1 pt)** (look for anouncements on [facebook page](http://www.facebook.com/groups/faflabs/) about writing tutorials/explanations)
 * Active member of Enlightenment **(1 pt)** _can be used only once_
 * Making additional tasks provided in laboratory work **(0-7 pt)** _number of points will be mentioned for each task_
 
