@@ -3,21 +3,16 @@
 **All reports should be in english and in .PDF format**
 
 # Red Pill
-First of all you need access to a private/public organization repository. For this follow:
-* Register on GitHub
-* Contact me and ask for repository. Do not forget to mention:
-  * Your real name+surname
-  * Your GitHub nickname
-  * If you want a private or public repo (both are free)
+First of all you need access to a private/public organization repository. [How to do it?](https://github.com/TUM-FAF/WP/wiki/GitHub-Workflow)
 
 When your repository is set up, I suggest doing following steps:
 
-1. Clone repository on your working machine
+1. Clone repository on your working machine (if it is new uninitialized repository than you'll have to initialize it)
 2. Add .gitignore and README files [details here](https://github.com/TUM-FAF/WP/blob/master/lab%231/lab%231.md#using-vcs-git-or-svn-and-github)
 3. Create a new branch (ex. _development_)
 4. Create laboratory work #1 folder (lab#1)
-5. Work on your lab, commit often
-6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of
+5. Work on your lab, commit often (when necessary)
+6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of (and other related stuff). If youp project requires some specific steps to be done in order to compile/run your project, add this details in README.
 7. Merge branch with master
 8. Create a laboratory work report that will contain:
   * Title page
