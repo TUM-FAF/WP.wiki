@@ -12,7 +12,7 @@ When your repository is set up, I suggest doing following steps:
 3. Create a new branch (ex. _development_)
 4. Create laboratory work #1 folder (lab#1)
 5. Work on your lab, commit often (when necessary)
-6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of (and other related stuff). If youp project requires some specific steps to be done in order to compile/run your project, add this details in README.
+6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of (and other related stuff). If you project requires some specific steps to be done in order to compile/run your project, add this details in README.
 7. Merge branch with master
 8. Create a laboratory work report that will contain:
   * Title page
