@@ -30,9 +30,11 @@ Both paths have different laboratory works and some differences in:
 You’ll follow _New curriculum_.
 Laboratory works are more complex, covers all the material from _Old curriculum (Blue pill)_ and try to cover new nowadays technologies. There are much more points, so even if you think that you are middle-skilled developer, you anyway can have highest mark.
 
-You'll have to work using GIT. If you’ll submit your work before deadline, I’ll count it as presence at laboratory hours.
+You'll have to work using GIT and GitHug.
 
 List of available laboratory works and their details are on [[Red Pill page|https://github.com/TUM-FAF/WP/wiki/Red-Pill]].
+
+If you’ll submit your work 1 day before deadline, I’ll count it as presence at laboratory hours. You have to [submit](Submission Process) your work and get a response that everything is ok and you are free from next laboratory work hours.
 
 ### Blue Pill
 You’ll follow _Old curriculum_.
