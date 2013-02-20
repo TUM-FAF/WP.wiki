@@ -34,7 +34,7 @@ You'll have to work using GIT and GitHug.
 
 List of available laboratory works and their details are on [[Red Pill page|https://github.com/TUM-FAF/WP/wiki/Red-Pill]].
 
-If you’ll submit your work 1 day before deadline, I’ll count it as presence at laboratory hours. You have to [submit](Submission Process) your work and get a response that everything is ok and you are free from next laboratory work hours.
+If you’ll submit your work 1 day before deadline, I’ll count it as presence at laboratory hours. You have to [submit](https://github.com/TUM-FAF/WP/wiki/Submission-Process) your work and get a response that everything is ok and you are free from next laboratory work hours.
 
 ### Blue Pill
 You’ll follow _Old curriculum_.
