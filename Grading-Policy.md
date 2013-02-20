@@ -43,4 +43,4 @@ You loose points for:
   * max 1 week after **(3pt)**
   * max 1 month after **(5pt)**
 
-_If for a laboratory work is due 3rd of March (for example), it means that you should submit it between 00:00:00 03.03.2013 and 25:59:59 03.03.2013 inclusive. One day defore deadline will be between 00:00::00 02.03.2013 and 25:59:59 02.03.2013. All mentions about time and deadline follow the rule of 24 hours time frames._
+_If for a laboratory work is due 3rd of March (for example), it means that you should submit it between 00:00:00 03.03.2013 and 23:59:59 03.03.2013 inclusive. One day defore deadline will be between 00:00::00 02.03.2013 and 23:59:59 02.03.2013. All mentions about time and deadline follow the rule of 24 hours time frames._
