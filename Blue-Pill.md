@@ -27,6 +27,7 @@ Student will become familiar with available GDI primitives and will be able to c
   * Planes (rectangle, circle ...)
   * Text
   * Bitmap (not mandatory)
+
 ### Objectives With Points
 * Display custom (draw anything in mspaint) bitmap **(1 pt)**
 * Ensure that your application has no flickering and explain whow you achieved it **(1 pt)**
