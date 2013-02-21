@@ -14,10 +14,12 @@ When your repository is set up, I suggest doing following steps:
 5. Work on your lab, commit often (when necessary)
 6. When your work is done, write a readme that explains what you've done, any problems you encountered, any things you are proud of (and other related stuff). If you project requires some specific steps to be done in order to compile/run your project, add this details in README.
 7. Merge branch with master
-8. Create a laboratory work report that will contain:
+8. Push changes to GitHub
+9. Create a laboratory work report that will contain ([example](https://github.com/TUM-FAF/WP)):
   * Title page
+  * Table with gained points 
   * Next pages - a copy of readme
-9. Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/permalink/489015967801646/) with topic: [TUM][FAF Labs][WP] Name Surname
+10. Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/doc/494382817264961/) with topic: [TUM][FAF Labs][WP] Name Surname
 
 To submit other laboratory works, start from point 3 or 4.
 Send laboratory work's reports into the same email topic (write into the same thread).
