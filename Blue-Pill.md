@@ -17,24 +17,60 @@ Knowledge about basics of event-driven programming, understanding of window’s 
 
 # Laboratory work #2
 ## GDI primitives
+### Purpose
+Student will become familiar with available GDI primitives and will be able to create a 2D animation.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
 
 # Laboratory work #3
 ## Bezier curve
+### Purpose
+Student will know on of the most powerfull graphic primitives - Bezier curve. She will be able to define Bezier curves unsing polinomial method or using built-in Win32 API functions: _PolyBezier_ and _PolyBezierTo_.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
 
 # Laboratory work #4
 ## Basics of working with mouse
+### Purpose
+Student will be able to capture and process mouse events such as move and click and to detect cursor relative to window position.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
 
 # Laboratory work #5
 ## Basics of working with keyboard
+### Purpose
+Student will be able to capture keyboard messages and to detect special keys events.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
 
 # Laboratory work #6
 ## Basic principles of using chronometer. Chronometer usages.
+### Purpose
+Ability to define _Windows Timer_ and use it to draw an animated digital and analog clock. Also she’ll be able to tweak animations using _Timer_.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
 
 # Laboratory work #7
 ## Child windowses
+### Purpose
+Ability to create applications with multiple windowses, and to manage them (gain control over different windowses).
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
 _todo_
