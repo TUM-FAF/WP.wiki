@@ -37,4 +37,6 @@ You report should contain:
 * Bibliography (if any)
 * Appendices (here should be your code and screenshots)
 
-Your report should follow **Gost 7.32-2001** standart.
+Your report should follow **Gost 7.32-2001** standart. You can find an example [here](https://github.com/TUM-FAF/WP).
+
+You have to print this report, and you should be ready to give answers to questions from university guidebook.
