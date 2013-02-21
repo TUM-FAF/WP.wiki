@@ -3,7 +3,7 @@
 These laboratory works are based on Charles Petzold _Programming Windows_ book (5th edition).
 
 # Laboratory work #1
-## Window Handling.
+## Window Handling
 ### Purpose
 Knowledge about basics of event-driven programming, understanding of window’s class and basic possibilities of Win32 API. Also she will try to understand and process OS messages.
 
@@ -15,20 +15,26 @@ Knowledge about basics of event-driven programming, understanding of window’s 
 * Limit minimal window width and height in order to keep text visible always **(1pt)**
 * Change behavior of different window actions (at least 3). For ex.: on clicking close button, move window to a random location on display working space. **(1pt)**
 
-## Laboratory work #2
+# Laboratory work #2
+## GDI primitives
 _todo_
 
-## Laboratory work #3
+# Laboratory work #3
+## Bezier curve
 _todo_
 
-## Laboratory work #4
+# Laboratory work #4
+## Basics of working with mouse
 _todo_
 
-## Laboratory work #5
+# Laboratory work #5
+## Basics of working with keyboard
 _todo_
 
-## Laboratory work #6
+# Laboratory work #6
+## Basic principles of using chronometer. Chronometer usages.
 _todo_
 
-## Laboratory work #7
+# Laboratory work #7
+## Child windowses
 _todo_
