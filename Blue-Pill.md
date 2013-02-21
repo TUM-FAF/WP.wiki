@@ -21,9 +21,15 @@ Knowledge about basics of event-driven programming, understanding of window’s 
 Student will become familiar with available GDI primitives and will be able to create a 2D animation.
 
 ### Mandatory Objectives
-_todo_
+* Create a Windows Application that will have in its client region an animation
+* Implement animation using all GDI primitives
+  * Lines
+  * Planes (rectangle, circle ...)
+  * Text
+  * Bitmap (not mandatory)
 ### Objectives With Points
-_todo_
+* Display custom (draw anything in mspaint) bitmap **(1 pt)**
+* Ensure that your application has no flickering and explain whow you achieved it **(1 pt)**
 
 # Laboratory work #3
 ## Bezier curve
