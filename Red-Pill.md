@@ -1,14 +1,14 @@
 # _do not remove_
 # Laboratory work #1
-## Window. Window handling. Basic window’s form elements
-For details go to [lab#1 folder](https://github.com/TUM-FAF/WP/blob/master/lab%231/lab%231.md)
+## Window. Window Handling. Basic Form Elements
+For details go to [lab#1 folder](https://github.com/TUM-FAF/WP/blob/master/lab%231/)
 
 # Laboratory work #2
-## Advanced window’s form elements. Child windowses. Basics of working with keyboard.
-_todo_
+## Advanced Form Elements. Child Windowses. Basics of Working With Keyboard.
+For details go to [lab#2 folder](https://github.com/TUM-FAF/WP/tree/master/lab%232)
 
 # Laboratory work #3
-## Basics of working with mouse. GDI primitives. Bezier curve. Windows Timer.
+## Basics of Working with Mouse. GDI Primitives. Bezier Curve. Windows Timer.
 _todo_
 
 # Laboratory work #4
@@ -24,5 +24,5 @@ _todo_
 _todo_
 
 # Laboratory work #7
-## WinRT API. Creating a Windows Store application.
+## WinRT API. Creating a Windows Store Application.
 _todo_
