@@ -37,6 +37,8 @@ You report should contain:
 * Bibliography (if any)
 * Appendices (here should be your code and screenshots)
 
-Your report should follow **Gost 7.32-2001** standart. You can find an example [here](https://github.com/TUM-FAF/WP).
+Your report should follow provided [standart](https://github.com/TUM-FAF/WP/blob/master/Report%20standarts%20(blue%20pill\).pdf) or [template](https://github.com/TUM-FAF/WP/blob/master/WP%20FAF%20111%20Name%20Surname%20Lab%230%20(blue%20pill\).pdf). All examples are located in [repository](https://github.com/TUM-FAF/WP).
 
-You have to print this report, and you should be ready to give answers to questions from university guidebook.
+Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/doc/494382817264961/) with topic: [TUM][FAF Labs][WP] Name Surname
+
+Be ready to answer questions from university guidebook.
