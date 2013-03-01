@@ -19,6 +19,7 @@ When your repository is set up, I suggest doing following steps:
   * Title page
   * Table with gained points 
   * Next pages - a copy of readme
+  * Title of the .pdf file should follow this pattern: _(WP FAF 111 Name Surname lab#0.pdf)_
 10. Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/doc/494382817264961/) with topic: [TUM][FAF Labs][WP] Name Surname
 
 To submit other laboratory works, start from point 3 or 4.
@@ -37,8 +38,9 @@ You report should contain:
 * Bibliography (if any)
 * Appendices (here should be your code and screenshots)
 
-Your report should follow provided [standart](https://github.com/TUM-FAF/WP/blob/master/Report%20standarts%20(blue%20pill\).pdf) or [template](https://github.com/TUM-FAF/WP/blob/master/WP%20FAF%20111%20Name%20Surname%20Lab%230%20(blue%20pill\).pdf). All examples are located in [repository](https://github.com/TUM-FAF/WP).
+Your report should follow provided [standart](https://github.com/TUM-FAF/WP/blob/master/Report%20standarts%20(blue%20pill\).pdf) or [template](https://github.com/TUM-FAF/WP/blob/master/WP%20FAF%20111%20Name%20Surname%20Lab%230%20(blue%20pill\).pdf). All examples are located in [repository](https://github.com/TUM-FAF/WP). Title of the .pdf file should follow this pattern: _(WP FAF 111 Name Surname lab#0.pdf)_
 
 Send this report to my email that you can find [here](http://www.facebook.com/groups/faflabs/doc/494382817264961/) with topic: [TUM][FAF Labs][WP] Name Surname
+
 
 Be ready to answer questions from university guidebook.
