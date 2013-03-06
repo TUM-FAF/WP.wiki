@@ -38,9 +38,10 @@ You loose points for:
 * Copy-paste code (2 pt)
 * Inability to explain your code (3 pt)
 * Submission of laboratory work after deadline:
-  * max 1 day after **(1pt)**
-  * max 3 days after **(2pt)**
-  * max 1 week after **(3pt)**
-  * max 1 month after **(5pt)**
+  * max 1 day after **(1 pt)**
+  * max 3 days after **(2 pt)**
+  * max 1 week after **(3 pt)**
+  * max 1 month after **(5 pt)**
+  * more **(10 pt)**
 
 _If for a laboratory work is due 3rd of March (for example), it means that you should submit it between 00:00:00 03.03.2013 and 23:59:59 03.03.2013 inclusive. One day defore deadline will be between 00:00::00 02.03.2013 and 23:59:59 02.03.2013. All mentions about time and deadline follow the rule of 24 hours time frames._
