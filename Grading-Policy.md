@@ -2,28 +2,29 @@ There are 7 laboratory works (maybe 6 for Red Pill).
 
 Marks for laboratory works are in range of 2 to 10 inclusive.
 
-For each laboratory work you have 3 points by default. You also start with 3 additional points. First week after mid term you'll get 3 more points.
+You start with 3 points. First week after mid term you'll get 3 more points.
 
 Points are cumulative, common and mutable _(forward)_ between laboratory works.
 
 
 ### Example:
-|Laboratory Work|Points from office|Gain|Previous+Gain|Mark|Remaining Points|
-|---------------|------------------|----|-------------|----|----------------|
-|               |3                 |    |             |    |                |
-|1              |3                 |6   |12           |10  |2               |
-|2              |3                 |6   |11           |10  |1               |
-|3              |3                 |5   | 9           |9   |0               |
-|4              |6                 |4   |10           |10  |0               |
-|5              |3                 |4   | 7           |7   |0               |
-|6              |3                 |4   | 7           |7   |0               |
-|7              |3                 |5   | 8           |8   |0               |
+|Laboratory Work|Gain|Previous+Gain|Mark|Remaining Points|
+|---------------|----|-------------|----|----------------|
+|               |3   |             |    |3               |
+|1              |9   |12           |10  |2               |
+|2              |9   |11           |10  |1               |
+|3              |8   | 9           |9   |0               |
+|4              |7   |10           |10  |0               |
+|5              |7   | 7           |7   |0               |
+|6              |7   | 7           |7   |0               |
+|7              |8   | 8           |8   |0               |
 
 **Total** round(61/7) = 9
 
 **A mark for laboratory work is submitted only after your work was accepted (so you have to present all laboratory works).**
 
 You gain points for:
+* Doing mandatory tasks **(3 pt)**
 * Submitting laboratory work before deadline day **(1 pt)**
 * Following clear and nice code style **(1 pt)**
 * Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _only for Red Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
