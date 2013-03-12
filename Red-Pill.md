@@ -8,12 +8,12 @@ For details go to [lab#1 folder](https://github.com/TUM-FAF/WP/blob/master/lab%2
 For details go to [lab#2 folder](https://github.com/TUM-FAF/WP/tree/master/lab%232)
 
 # Laboratory work #3
-## Basics of Working with Mouse. GDI Primitives. Bezier Curve. Windows Timer.
-_todo_
+## Basics of Working with Mouse. GDI Primitives. Bezier Curve.
+For details go to [lab#3 folder](https://github.com/TUM-FAF/WP/tree/master/lab%233)
 
 # Laboratory work #4
-## _todo_
-_todo_
+## Windows Timer. Animation.
+For details go to [lab#4 folder](https://github.com/TUM-FAF/WP/tree/master/lab%234)
 
 # Laboratory work #5
 ## _todo_
