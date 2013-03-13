@@ -32,6 +32,7 @@ You gain points for:
 * Submission papers that follow standards **(1 pt)** _only for Blue Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * Make some considerable and useful contribution to [WP repository wiki](https://github.com/TUM-FAF/WP/wiki) **(1 pt)** (look for anouncements on [facebook page](http://www.facebook.com/groups/faflabs/) about writing tutorials/explanations)
 * Making additional tasks provided in laboratory work **(0-7 pt)** _number of points will be mentioned for each task_
+* Learn blind typing in any alternative keyboard **(mark 10 for lab 6 and 7 without a report)** _only for Red Pill_
 
 You loose points for:
 * Copy-paste submission paper contents **(2 pt)**
