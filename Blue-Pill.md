@@ -40,6 +40,7 @@ Student will know on of the most powerfull graphic primitives - Bezier curve. Sh
 ### Mandatory Objectives
 * Draw a Bezier curve using standard GDI functions (which have word _bezier_ in their names)
 * Draw a Bezier curve by computing its position using formulas
+
 ### Objectives With Points
 * Use multiple colours when drawing Bezier curve computed by formula **(2 pt)**
 * Join multiple Bezier curves in order to form a closed figure **(2 pt)**
