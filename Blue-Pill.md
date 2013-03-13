@@ -51,9 +51,12 @@ Student will know on of the most powerfull graphic primitives - Bezier curve. Sh
 Student will be able to capture and process mouse events such as move and click and to detect cursor relative to window position.
 
 ### Mandatory Objectives
-_todo_
+* Draw an object that can be moved using keyboard arrows. Also provide a way to rotate this object.
+
 ### Objectives With Points
-_todo_
+* Reset object position by hiting space button on keyboard **(1 pt)**
+* Add ability to zoom object **(2 pt)**
+* Provide different keys bindings for different rotation speeds **(1 pt)**
 
 # Laboratory work #5
 ## Basics of working with keyboard
