@@ -38,9 +38,11 @@ Student will become familiar with available GDI primitives and will be able to c
 Student will know on of the most powerfull graphic primitives - Bezier curve. She will be able to define Bezier curves unsing polinomial method or using built-in Win32 API functions: _PolyBezier_ and _PolyBezierTo_.
 
 ### Mandatory Objectives
-_todo_
+* Draw a Bezier curve using standard GDI functions (which have word _bezier_ in their names)
+* Draw a Bezier curve by computing its position using formulas
 ### Objectives With Points
-_todo_
+* Use multiple colours when drawing Bezier curve computed by formula **(2 pt)**
+* Join multiple Bezier curves in order to form a closed figure **(2 pt)**
 
 # Laboratory work #4
 ## Basics of working with mouse
