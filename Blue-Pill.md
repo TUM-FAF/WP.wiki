@@ -46,6 +46,16 @@ Student will know on of the most powerfull graphic primitives - Bezier curve. Sh
 * Join multiple Bezier curves in order to form a closed figure **(2 pt)**
 
 # Laboratory work #4
+## Basics of working with keyboard
+### Purpose
+Student will be able to capture keyboard messages and to detect special keys events.
+
+### Mandatory Objectives
+_todo_
+### Objectives With Points
+_todo_
+
+# Laboratory work #5
 ## Basics of working with mouse
 ### Purpose
 Student will be able to capture and process mouse events such as move and click and to detect cursor relative to window position.
@@ -58,15 +68,6 @@ Student will be able to capture and process mouse events such as move and click 
 * Add ability to zoom object **(2 pt)**
 * Provide different keys bindings for different rotation speeds **(1 pt)**
 
-# Laboratory work #5
-## Basics of working with keyboard
-### Purpose
-Student will be able to capture keyboard messages and to detect special keys events.
-
-### Mandatory Objectives
-_todo_
-### Objectives With Points
-_todo_
 
 # Laboratory work #6
 ## Basic principles of using chronometer. Chronometer usages.
