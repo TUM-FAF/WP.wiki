@@ -64,9 +64,14 @@ Student will be able to capture keyboard messages and to detect special keys eve
 Student will be able to capture and process mouse events such as move and click and to detect cursor relative to window position.
 
 ### Mandatory Objectives
-_todo_
+* Modify application from lab#3 such that it will be possible to move curve control points with mouse. Changes should be in real-time.
+* Modify application from lab#4 such that it will be possible to move image with mouse 
+
 ### Objectives With Points
-_todo_
+* Join both applications in one **(2 pt)**
+* Zoom any object using mouse wheel **(1 pt)**
+* Change color of Bezier curve when it is modified **(1 pt)**
+* Add pulsation effect to image **(1 pt)**
 
 # Laboratory work #6
 ## Basic principles of using chronometer. Chronometer usages.
