@@ -35,6 +35,11 @@ You gain points for:
 * Learn blind typing in any alternative keyboard layout **(get an automatic mark 10 for lab 6 and 7 without a report)** _only for Red Pill_ (at least 25wpm with unproductive keystrokes < 6% on [typing.io](typing.io)). I would recomend:
   * [Colemak](http://colemak.com/)
   * [Simplified Dvorak](http://en.wikipedia.org/wiki/Dvorak_Simplified_Keyboard)
+* [Google Code Jam 2013](https://code.google.com/codejam)
+  * Pass Qualification Round **(1 pt)**
+  * Pass Online Round 1 **(1 pt)**
+  * Pass Online Round 2 **(1 pt)**
+  * Pass Online Round 3 **(1 pt)**
 
 You loose points for:
 * Copy-paste submission paper contents **(2 pt)**
