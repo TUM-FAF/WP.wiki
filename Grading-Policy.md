@@ -40,6 +40,7 @@ You gain points for:
   * Pass Online Round 1 **(1 pt)**
   * Pass Online Round 2 **(1 pt)**
   * Pass Online Round 3 **(1 pt)**
+* Get accepted at [GSoC 2013](http://www.google-melange.com/gsoc/homepage/google/gsoc2013). As a report submit your accepted proposal + a conclusion **(get an automatic mark 10 for lab 5)** _only for Red Pill_
 
 You loose points for:
 * Copy-paste submission paper contents **(2 pt)**
