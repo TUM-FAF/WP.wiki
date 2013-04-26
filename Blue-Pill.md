@@ -79,9 +79,13 @@ Student will be able to capture and process mouse events such as move and click 
 Ability to define _Windows Timer_ and use it to draw an animated digital and analog clock. Also she’ll be able to tweak animations using _Timer_.
 
 ### Mandatory Objectives
-_todo_
+* Create a digital clock (HH:MM:SS) which will update each second using _Windows Timer_
+* Create an analog clock with dial and arrows for hours, minutes and seconds. Draw it using GDI primitives. Update it each second using _Windows Timer_
+
 ### Objectives With Points
-_todo_
+* Add a switch to change between day and night mode (black on white and white on black) for one or both clocks **(2 pt)**
+* Add ability to set an alarm **(2 pt)**
+* Add a count down clock: you set a time interval, start the clock, it shows how much time left until set time and at given time it stops and ring an alarm or show a message **(4 pt)**
 
 # Laboratory work #7
 ## Child windowses
