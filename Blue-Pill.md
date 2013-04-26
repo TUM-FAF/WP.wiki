@@ -90,9 +90,15 @@ Ability to define _Windows Timer_ and use it to draw an animated digital and ana
 # Laboratory work #7
 ## Child windowses
 ### Purpose
-Ability to create applications with multiple windowses, and to manage them (gain control over different windowses).
+Ability to create applications with multiple windowses, and to manage them (gain control over different windows).
 
 ### Mandatory Objectives
-_todo_
+* Your application should be able to display 3 different figures (ex. triangle, square, circle...)
+* Your application should have a group of 3 radio buttons. Only one radio button can be active. Each radio button is responsible for showing one figure (ex. first radio button will show triangle when active, second will show square when active...)
+* Your application should have a group of 3 check boxes. Each check box has a color (eg. red, green, blue...). When no check boxes are checked than your figure have white or transparent background. When one check box is checked than your figure has its color.
+* Your application should have 2 buttons. One of them will make your figure move on a circular trajectory, the other one will stop this movement.
+
 ### Objectives With Points
-_todo_
+* All the check boxes can be checked at the same time. When 2 or 3 check boxes are checked then compute an average color and set it as figure's background. **(1 pt)**
+* Add one more button that will add a new figure's movement trajectory **(2 pt)**
+* Change figure's movement speed using mouse wheel **(2 pt)**
