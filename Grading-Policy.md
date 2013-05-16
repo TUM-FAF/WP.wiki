@@ -2,7 +2,7 @@ There are 7 laboratory works (maybe 6 for Red Pill).
 
 Marks for laboratory works are in range of 2 to 10 inclusive.
 
-You start with 3 points. First week after mid term you'll get 3 more points.
+You start with 3 points for Red Pill and 4 points for Blue Pill. First week after mid term you'll get 3 more points.
 
 Points are cumulative, common and mutable _(forward)_ between laboratory works.
 
