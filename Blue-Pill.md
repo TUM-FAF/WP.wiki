@@ -76,7 +76,7 @@ Student will be able to capture and process mouse events such as move and click 
 # Laboratory work #6
 ## Basic principles of using chronometer. Chronometer usages.
 ### Purpose
-Ability to define _Windows Timer_ and use it to draw an animated digital and analog clock. Also she’ll be able to tweak animations using _Timer_.
+Ability to define _Windows Timer_ and use it to draw an animated digital and analog clock. Ability to tweak animations using _Timer_.
 
 ### Mandatory Objectives
 * Create a digital clock (HH:MM:SS) which will update each second using _Windows Timer_
