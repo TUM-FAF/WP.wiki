@@ -2,7 +2,7 @@ There are 7 laboratory works (maybe 6 for Red Pill).
 
 Marks for laboratory works are in range of 2 to 10 inclusive.
 
-You start with 3 points for Red Pill and 4 points for Blue Pill. First week after mid term you'll get 3 more points.
+You start with 3 points. First week after mid term you'll get 3 more points.
 
 Points are cumulative, common and mutable _(forward)_ between laboratory works.
 
@@ -24,7 +24,7 @@ Points are cumulative, common and mutable _(forward)_ between laboratory works.
 **A mark for laboratory work is submitted only after your work was accepted (so you have to present all laboratory works).**
 
 You gain points for:
-* Doing mandatory tasks **(3 pt)**
+* Doing mandatory tasks **(4 pt)**
 * Submitting laboratory work before deadline day **(1 pt)**
 * Following clear and nice code style **(1 pt)**
 * Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _only for Red Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
