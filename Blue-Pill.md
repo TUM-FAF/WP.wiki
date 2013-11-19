@@ -81,6 +81,7 @@ Ability to define _Windows Timer_ and use it to draw an animated digital and ana
 ### Mandatory Objectives
 * Create a digital clock (HH:MM:SS) which will update each second using _Windows Timer_
 * Create an analog clock with dial and arrows for hours, minutes and seconds. Draw it using GDI primitives. Update it each second using _Windows Timer_
+* Implement both clocks in one window.
 
 ### Objectives With Points
 * Add a switch to change between day and night mode (black on white and white on black) for one or both clocks **(2 pt)**
