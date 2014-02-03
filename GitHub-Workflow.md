@@ -1,16 +1,13 @@
 1. Create a [GitHub](https://github.com/) account
-2. Contact me and ask for a [organization](https://github.com/TUM-FAF) repository. You have to mention:
-  * Your real name & surname
-  * Your GitHub nickname
-  * If you want a private or public repo (both are free)
-3. Install and setup Git on your machine
-  * Satandart way **(recomended)**:
+*  Install and setup Git on your machine
+  * Standard way **(recommended)**:
     * [Download](http://git-scm.com/) and install Git client
     * [Generate public](https://help.github.com/articles/generating-ssh-keys) & private key pair
     * Add public key to your account
   * Simple way:
     * Install [GitHub for windows](http://windows.github.com/)
     * Install [GitHub for Mac](http://mac.github.com/)
+* _(in process)_ Use FAFSide to create a new repository within [organisation](https://github.com/TUM-FAF)
 
 Now you are ready to work.
 
