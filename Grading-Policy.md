@@ -42,4 +42,4 @@ You loose points for:
 
 _If for a laboratory work is due 3rd of March (for example), it means that you should submit it between 00:00:00 03.03.2013 and 23:59:59 03.03.2013 inclusive. One day defore deadline will be between 00:00::00 02.03.2013 and 23:59:59 02.03.2013. All mentions about time and deadline follow the rule of 24 hours time frames._
 
-Deadlines are listet on a facebook [in a FAF Labs group file](http://www.facebook.com/groups/faflabs/doc/494382027265040/).
+Deadlines are listed on a facebook [in a FAF Labs group file](https://www.facebook.com/notes/faf-labs-121/doc/1401172376807123).
