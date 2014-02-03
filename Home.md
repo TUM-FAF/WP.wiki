@@ -19,7 +19,7 @@
 - Testing
 
 ## Rules About Rules
-Laboratory work follow rules that where public when submission was done. If you'll do a submission after rules change, your submission will be processed using new rules. 
+Laboratory work follow rules that where public when submission was done. If you'll do a submission after rules change, your submission will fall under new rules. 
 
 ## ![Red pill and Blue pill](https://raw.github.com/TUM-FAF/WP/master/red_pill_and_blue_pill.png)
 Both paths have different laboratory works and some differences in:
@@ -49,7 +49,7 @@ You can foresee your marks by following [[Grading Policy rules|https://github.co
 In order to pass this course you have to submit all you laboratory works. For details view [[Submission Process page|https://github.com/TUM-FAF/WP/wiki/Submission-Process]].
 
 ## Having questions?
-First check [issues page](https://github.com/TUM-FAF/WP/issues?state=open) and [closed issues page](https://github.com/TUM-FAF/WP/issues?page=1&state=closed). Then check [facebook page](http://www.facebook.com/groups/faflabs/).
+First check [issues page](https://github.com/TUM-FAF/WP/issues?state=open) and [closed issues page](https://github.com/TUM-FAF/WP/issues?page=1&state=closed). Then check [facebook page](https://www.facebook.com/groups/faflabs121/).
 
 If your question is still unanswered then:
 * if your question is about schedule, classroom, some events, some deadlines or anything else that is specific for your group, ask it on [facebook page](http://www.facebook.com/groups/faflabs/)
@@ -57,7 +57,7 @@ If your question is still unanswered then:
 
 ## Stay updated
 In order to recieve changes on repository or on its wiki, there is a **watching** button on top of repository page.
-Also you can keep an eye (email feeds, sms notifications ...) on [facebook group page](http://www.facebook.com/groups/faflabs/).
+Also you can keep an eye (email feeds, sms notifications ...) on [facebook group page](http://www.facebook.com/groups/faflabs/). If you don't have a facebook account then find a classmate buddy who will announce you about new updates.
 
 ## Want to contribute?
 ### Contribute to laboratory works descriptions or samples
