@@ -27,7 +27,7 @@ You gain points for:
 * Doing mandatory tasks **(3 pt)**
 * Submitting laboratory work before deadline day **(1 pt)**
 * Following clear and nice code style **(1 pt)**
-* Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)** _only for Red Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
+* Working on laboratory work using GIT and using as remote repository provided github repo **(1 pt)**_, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * Submission papers that follow standards **(1 pt)** _only for Blue Pill, details [here](https://github.com/TUM-FAF/WP/wiki/Submission-Process)_
 * Making additional tasks provided in laboratory work **(0-7 pt)** _number of points will be mentioned for each task_
 
