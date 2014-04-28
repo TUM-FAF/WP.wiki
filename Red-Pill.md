@@ -16,13 +16,9 @@ For details go to [lab#3 folder](https://github.com/TUM-FAF/WP/tree/master/lab%2
 For details go to [lab#4 folder](https://github.com/TUM-FAF/WP/tree/master/lab%234)
 
 # Laboratory work #5
-## _todo_
-_todo_
+## Collaboration.
+For details go to [lab#5 folder](https://github.com/TUM-FAF/WP/tree/master/lab%235)
 
 # Laboratory work #6
-## _todo_
-_todo_
-
-# Laboratory work #7
-## WinRT API. Creating a Windows Store Application.
-_todo_
+## C#. WinRT API.
+For details go to [lab#6 folder](https://github.com/TUM-FAF/WP/tree/master/lab%236)
