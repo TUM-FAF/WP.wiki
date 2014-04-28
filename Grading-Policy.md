@@ -1,4 +1,4 @@
-There are 7 laboratory works (maybe 6 for Red Pill).
+There are 7 laboratory works (6 for Red Pill).
 
 Marks for laboratory works are in range of 2 to 10 inclusive.
 
